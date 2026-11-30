@@ -1,0 +1,10 @@
+a=((1,2,3,4,5))
+print(type(a))
+b=tuple((6,7,8,9,10))
+print(type(b))
+print(a)
+print(b)
+d,*c,e=a
+print(d)
+print(c)
+print(e)

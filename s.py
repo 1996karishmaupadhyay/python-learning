@@ -1,0 +1,11 @@
+a={1,2,3,4,5}
+b={3,6,7,8,9}
+print(a)
+print(b)
+a.add(9)
+u=a.union(b)
+print(u)
+i=a.intersection(b)
+print(i)
+d=a.difference(b)
+print(d)
